@@ -1,8 +1,6 @@
+<h1 align="center">K Darshan Gowda</h1>
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=soft&color=0:020617,50:115e59,100:0f766e&height=180&section=header&text=K%20Darshan%20Gowda&fontSize=42&fontColor=f8fafc&desc=Full-Stack%20%26%20Mobile%20Developer%20%7C%20Spring%20Boot%20%E2%80%A2%20React.js%20%E2%80%A2%20React%20Native&descAlignY=66&descSize=15"
-    alt="K Darshan Gowda Banner"
-  />
+  <b>Full-Stack and Mobile Developer</b> · Spring Boot · React.js · React Native
 </p>
 
 <p align="center">
