@@ -52,24 +52,29 @@ I build end-to-end software across **backend services, web dashboards, and mobil
 ### GitHub Snapshot
 
 <p align="center">
-  <img
-    height="160"
-    src="https://github-readme-stats.vercel.app/api?username=darshank4229&show_icons=true&hide_border=true&bg_color=020617&title_color=2dd4bf&icon_color=14b8a6&text_color=e2e8f0"
-    alt="GitHub Stats"
-  />
-  <img
-    height="160"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=darshank4229&layout=compact&hide_border=true&bg_color=020617&title_color=2dd4bf&text_color=e2e8f0"
-    alt="Top Languages"
-  />
+  <a href="https://github.com/darshank4229">
+    <img
+      height="160"
+      src="https://github-readme-stats.vercel.app/api?username=darshank4229&show_icons=true&hide_border=true&bg_color=020617&title_color=2dd4bf&icon_color=14b8a6&text_color=e2e8f0"
+      alt="GitHub Stats"
+    />
+  </a>
+  <a href="https://github.com/darshank4229?tab=repositories">
+    <img
+      height="160"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=darshank4229&layout=compact&hide_border=true&bg_color=020617&title_color=2dd4bf&text_color=e2e8f0"
+      alt="Top Languages"
+    />
+  </a>
 </p>
 
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=darshank4229&theme=dark&hide_border=true&background=020617&ring=14b8a6&fire=2dd4bf&currStreakLabel=2dd4bf"
-    alt="GitHub Streak"
-  />
-</p>
+  <a href="https://github.com/darshank4229">
+    <img
+      src="https://streak-stats.demolab.com?user=darshank4229&theme=dark&hide_border=true&background=020617&ring=14b8a6&fire=2dd4bf&currStreakLabel=2dd4bf"
+      alt="GitHub Streak"
+    />
+  </a>
 
 ---
 
