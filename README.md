@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/darshan-k-4229d23" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:darshanshyla23@gmail.com">
+  <a href="mailto:kdarshan.gowda4229@gmail.com">
     <img src="https://img.shields.io/badge/Email-14b8a6?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=darshank4229&label=Views&color=0f766e&style=flat-square" alt="Profile Views" />
@@ -75,5 +75,5 @@ I build end-to-end software across **backend services, web dashboards, and mobil
 
 <p align="center">
   Open to collaborating on backend systems, React web apps, and React Native mobile builds.<br/>
-  Reach out at <a href="mailto:darshanshyla23@gmail.com"><b>darshanshyla23@gmail.com</b></a>
+  Reach out at <a href="mailto:kdarshan.gowda4229@gmail.com"><b>kdarshan.gowda4229@gmail.com</b></a>
 </p>
